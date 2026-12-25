@@ -1,13 +1,13 @@
 PS C:\Users\user\Desktop\projects\10x-js> node reading.js
-Day 1: 11 pages
-Day 2: 12 pages
-Day 3: 13 pages
-Day 5: 15 pages
-Day 6: 16 pages
-Day 7: 17 pages
-Total pages: 84
-Days with more than 13 pages: 3
-Average pages per reading day: 14
-Days to finish a 200-page book: 14
-Pages read: 210
+დღე 1: 11 გვერდი
+დღე 2: 12 გვერდი
+დღე 3: 13 გვერდი
+დღე 5: 15 გვერდი
+დღე 6: 16 გვერდი
+დღე 7: 17 გვერდი
+სულ წაკითხული გვერდები: 84
+13-ზე მეტი გვერდის წაკითხვის დღეები: 3
+საშუალო დღიური რაოდენობა: 14
+წიგნის დასრულებისთვის საჭირო დღეები: 14
+სულ წაკითხული გვერდები: 210
 PS C:\Users\user\Desktop\projects\10x-js> 
