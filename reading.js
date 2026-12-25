@@ -22,15 +22,15 @@ for (let day = 1; day <= 7; day++) {
     bigDays++;
   }
 
-  console.log(`Day ${day}: ${pages} pages`);
+  console.log(`დღე ${day}: ${pages} გვერდი`);
 }
 
 // საშუალო
 const average = sum / readingDays;
 
-console.log("Total pages:", sum);
-console.log("Days with more than 13 pages:", bigDays);
-console.log("Average pages per reading day:", average);
+console.log("სულ წაკითხული გვერდები:", sum);
+console.log("13-ზე მეტი გვერდის წაკითხვის დღეები:", bigDays);
+console.log("საშუალო დღიური რაოდენობა:", average);
 
 // 200-გვერდიანი წიგნი
 let bookPages = 0;
@@ -41,5 +41,5 @@ while (bookPages < 200) {
   bookDays++;
 }
 
-console.log("Days to finish a 200-page book:", bookDays);
-console.log("Pages read:", bookPages);
+console.log("წიგნის დასრულებისთვის საჭირო დღეები:", bookDays);
+console.log("სულ წაკითხული გვერდები:", bookPages);
